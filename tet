@@ -57,7 +57,7 @@
     }
 
     #gameCanvas {
-      background: white;
+      background: rosybrown;
       border-radius: 15px;
       box-shadow: 0 8px 30px rgba(217, 70, 166, 0.3);
       display: block;
